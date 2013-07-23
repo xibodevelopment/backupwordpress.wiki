@@ -1,3 +1,3 @@
-* > Support Request Text
+> Support Request Text
 
 Answer
