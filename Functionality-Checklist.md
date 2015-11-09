@@ -27,7 +27,7 @@ In BackUpWordPress if you navigate to your 'Daily Database' and hit 'Run Now'. T
 
 ##Scheduled Backups##
 
-Scheduled backups typically rely on the WP Cron. This is baked-in WordPress functionality to fire off scheduled tasks. It's what used to post publishing schedules & relies heavily on regular traffic to your site. 
+Scheduled backups typically rely on the [WP Cron.](http://code.tutsplus.com/articles/insights-into-wp-cron-an-introduction-to-scheduling-tasks-in-wordpress--wp-23119). This is baked-in WordPress functionality to fire off scheduled tasks. It's what used to post publishing schedules & relies heavily on regular traffic to your site. 
 
 
 ##File Backups##
