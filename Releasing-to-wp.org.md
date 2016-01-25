@@ -16,7 +16,9 @@ Before you release you should ensure you've properly tested the plugin.
 
 - After checking that version numbers were bumped up correctly, it’s time to prepare the changelog. 
 
-_You can use the git log as a starting point, run something like `git log X.X.X..HEAD --no-merges --oneline > changelog.txt` where X.X.X is the last release tag_
+    _You can use the git log as a starting point, run something like `git log X.X.X..HEAD --no-merges --oneline > changelog.txt` where X.X.X is the last release tag_
+
+    _However, you should always handcraft the changelog, a list of git commit messages is not enough.
 
 - You can also write an upgrade notice if deemed useful
 - The changelog should be added to `readme/readme-footer.txt`
