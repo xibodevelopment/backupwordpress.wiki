@@ -22,9 +22,7 @@ Before you release you should ensure you've properly tested the plugin.
 
 - You can also write an upgrade notice if deemed useful
 - The changelog should be added to `readme/readme-footer.txt`
-- Now run `grunt release`
 
-    _This will copy the necesary plugin files to `releases/svn/trunk`, you’ll then need to manually create a tag  folder in `svn/tags` for the new version (another opportunity for automating)._
-    _It will also create a zip file that you can use to quickly test it works on a test site_
+_run `svn list http://plugins.wordpress.org` to accept the certificate ( one time only )
 
-- Then either using the svn CLI or Cornerstone, you need to svn commit the tag folder and the trunk folder, after adding all the new files/changes
+then run `bin/./release.sh {tag}` from the plugin root folder
