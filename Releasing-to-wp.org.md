@@ -3,6 +3,7 @@ Before you release you should ensure you've properly tested the plugin.
 - Unit Tests Run.
 - You've verified the functionality of the plugin locally.
 - You've verified the functionality of the plugin on any hosted sites you have access to.
+- Things to test: activation/deactivation, uninstall, access admin, run a backup, upgrade.
 
 ### Release
 
