@@ -26,6 +26,8 @@ Before you release you should ensure you've properly tested the plugin.
 
 - run `grunt concat` to update the readme.txt file in the `/bin` folder
 
+- Tag the release: `git tag -a x.x.x -m "version x.x.x"` , `git push --tags`
+
 - run `svn list http://plugins.wordpress.org` to accept the certificate ( one time only )
 
 - run `bin/./release.sh {tag}` from the plugin root folder
