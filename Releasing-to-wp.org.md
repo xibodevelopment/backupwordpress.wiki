@@ -32,4 +32,4 @@ Before you release you should ensure you've properly tested the plugin.
 
 - run `svn list http://plugins.wordpress.org` to accept the certificate ( one time only )
 
-- run `bin/./release.sh {tag}` from the plugin root folder
+- run `grunt release`
