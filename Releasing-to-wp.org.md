@@ -24,6 +24,8 @@ Before you release you should ensure you've properly tested the plugin.
 - You can also write an upgrade notice if deemed useful
 - The changelog should be added to `readme/readme-footer.txt`
 
+- run `grunt concat` to update the readme.txt file in the `/bin` folder
+
 - run `svn list http://plugins.wordpress.org` to accept the certificate ( one time only )
 
 - run `bin/./release.sh {tag}` from the plugin root folder
