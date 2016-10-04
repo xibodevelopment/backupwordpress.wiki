@@ -6,6 +6,6 @@ Any plugin developer (listed in the plugin header) can request an addition of PT
 
 For example: `#ru_RU – @dashaluna`
 
-Info:
+**Useful Info**
  - List of locales: https://make.wordpress.org/polyglots/teams/
  - WP Translate docs: https://make.wordpress.org/polyglots/handbook/rosetta/theme-plugin-directories/
