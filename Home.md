@@ -2,6 +2,10 @@
 
 ## Local Setup
 
+- Clone the project
+- Run `npm install`
+- Run `composer install`
+
 ##For a Clean Installation with No Data
 
 ##For an Installation with Production Data
