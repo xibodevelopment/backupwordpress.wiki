@@ -30,7 +30,7 @@ Before you release you should ensure you've properly tested the plugin.
 
 - Tag the release: `git tag -a x.x.x -m "version x.x.x"` , `git push --tags`
 
-- run `svn list http://plugins.wordpress.org` to accept the certificate ( one time only )
+- run `svn list https://plugins.svn.wordpress.org` to accept the certificate ( one time only )
 
 - run `grunt release`
 
