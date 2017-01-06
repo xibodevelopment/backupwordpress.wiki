@@ -1,5 +1,3 @@
-# BackUpWordPress Pro Extensions' Documentation
-
 ## Release Process for all Pro Extensions
 
 ### BackUpWordPress Pro Windows Azure
